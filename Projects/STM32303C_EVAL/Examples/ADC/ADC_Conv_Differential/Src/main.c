@@ -132,14 +132,14 @@ int main(void)
   /* Run the ADC calibration in differential mode */  
   if (HAL_ADCEx_Calibration_Start(&AdcHandle, ADC_DIFFERENTIAL_ENDED) != HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler();
   }
   
   /* Start ADC conversion on regular group with interruption */
   if (HAL_ADC_Start_IT(&AdcHandle) != HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler();
   }
   

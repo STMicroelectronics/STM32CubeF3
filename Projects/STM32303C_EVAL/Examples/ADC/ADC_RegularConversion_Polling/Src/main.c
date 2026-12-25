@@ -122,7 +122,7 @@ int main(void)
     /*##-3- Start the conversion process #######################################*/
     if (HAL_ADC_Start(&AdcHandle) != HAL_OK)
     {
-      /* Start Conversation Error */
+      /* Start Conversion Error */
       Error_Handler();
     }
 

@@ -3,7 +3,7 @@
   * @file    DAC/DAC_SimpleConversion/Src/main.c
   * @author  MCD Application Team
   * @brief   This example provides a short description of how to use the DAC
-  *          peripheral to do a simple conversation.
+  *          peripheral to do a simple conversion.
   ******************************************************************************
   * @attention
   *

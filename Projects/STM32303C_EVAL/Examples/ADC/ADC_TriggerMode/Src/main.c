@@ -89,7 +89,7 @@ int main(void)
   /*##-4- Start the conversion process and enable interrupt ##################*/
   if (HAL_ADC_Start_IT(&AdcHandle) != HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler();
   }
 

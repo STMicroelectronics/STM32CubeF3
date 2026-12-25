@@ -80,13 +80,13 @@ int main(void)
   /* Run the ADC calibration in single-ended mode */  
   if (HAL_ADCEx_Calibration_Start(&AdcHandle1, ADC_SINGLE_ENDED) != HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler();
   }
   
   if (HAL_ADCEx_Calibration_Start(&AdcHandle2, ADC_SINGLE_ENDED) != HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler();
   }
   
