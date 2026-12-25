@@ -149,7 +149,7 @@ int main(void)
     }
   }
   
-  /*##-11- Unlink the RAM disk I/O driver ####################################*/
+  /*##-11- Unlink the micro SD disk I/O driver ###############################*/
   FATFS_UnLinkDriver(SDPath);
 
   

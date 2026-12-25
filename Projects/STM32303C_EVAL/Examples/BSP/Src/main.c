@@ -147,7 +147,7 @@ static void SystemClock_Config(void)
   RCC_OscInitStruct.PLL.PLLMUL = RCC_PLL_MUL9;
   if (HAL_RCC_OscConfig(&RCC_OscInitStruct)!= HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler(); 
   }
     	
@@ -160,7 +160,7 @@ static void SystemClock_Config(void)
   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV1;
   if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_2)!= HAL_OK)
   {
-    /* Start Conversation Error */
+    /* Start Conversion Error */
     Error_Handler(); 
   }
 }
